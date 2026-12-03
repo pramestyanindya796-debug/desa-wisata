@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: url('ponggok1.jpeg') center center / cover no-repeat fixed;
+    line-height: 1.6;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* memberikan efek gelap tanpa kehilangan detailnya*/
+    z-index: -1; /*memberikan elemen belakang agar tidak menutupi konten utama*/
+}
+
+header {
+    background: #0093E9;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #333;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 15px;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background: #0093E9;
+}
+
+section {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 8px;
+    color: #333;
+}
+
+.galeri-container {
+    display: flex;
+    flex-wrap: wrap; /* item otomatis berpindah baris jika ruang tidak cukup */
+    gap: 15px; /* memberi jarak pada item */
+    justify-content: center;
+    padding: 20px;
+}
+
+.galeri-item {
+    width: 200px;
+    height: 150px;
+    border-radius: 8px;
+    overflow: hidden; /* membatasi gambar agar tidak keluar dari area galeri-item */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.galeri-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /*Memastikan gambar tetap proporsional dan memenuhi kotak tanpa distorsi.*/
+    display: block; /*Menghilangkan jarak kosong di bawah gambar, yang kadang muncul karena gambar dianggap sebagai elemen inline.*/
+}
+
+.galeri-item:hover {
+    transform: scale(1.05); /* menciptakan efek zoom*/
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /*Menambah intensitas bayangan agar terlihat lebih menonjol saat di-hover.*/
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0093E9;
+    color: #fff; 
+}
