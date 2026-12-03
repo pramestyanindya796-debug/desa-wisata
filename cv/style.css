@@ -1,0 +1,89 @@
+body {
+    background-color: #F5E6D8; /* Coklat Nude */
+    color: #5A3E36; /* Coklat Blush */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style untuk navigasi */
+nav {
+    background-color: #D4A59A; /* Coklat Blush lebih terang */
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #5A3E36; /* Coklat Blush */
+    text-decoration: none;
+    padding: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #F5E6D8; /* Coklat Nude untuk hover */
+}
+
+/* Garis pembatas */
+hr {
+    border: 1px solid #5A3E36; /* Coklat Blush */
+    margin: 20px 0;
+}
+
+/* Header style */
+header {
+    background-color: #D4A59A; /* Coklat Blush */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+header h1 {
+    margin: 0;
+    color: #5A3E36; /* Coklat Blush */
+}
+
+header p {
+    color: #7D564C; /* Coklat lebih tua */
+}
+
+/* Style gambar profil */
+header img {
+    border: 5px solid #5A3E36; /* Coklat Blush */
+}
+
+/* Artikel */
+article {
+    background-color: #E6CFC3; /* Coklat Nude terang */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+article h2 {
+    color: #5A3E36; /* Coklat Blush */
+}
+
+/* Tabel */
+table {
+    background-color: #E6CFC3; /* Coklat Nude terang */
+    border-collapse: collapse;
+    margin: 0 auto;
+    width: 100%;
+}
+
+table, th, td {
+    border: 1px solid #5A3E36; /* Coklat Blush */
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #D4A59A; /* Coklat Blush */
+    padding: 10px;
+    border-radius: 5px;
+    color: #5A3E36; /* Coklat Blush */
+}
+
