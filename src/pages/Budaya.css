@@ -1,0 +1,274 @@
+
+/* ========================================
+   GENERAL
+======================================== */
+
+.culture-page {
+  width: 100%;
+  overflow: hidden;
+  background: white;
+}
+
+/* ========================================
+   INTRO
+======================================== */
+
+.culture-detail-intro {
+  padding: 180px 10% 90px;
+  background: white;
+  text-align: center;
+}
+
+.culture-label {
+  color: #b58a45;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  line-height: 1.8;
+}
+
+.culture-detail-intro h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 55px);
+  font-weight: 500;
+  color: #26362b;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.culture-detail-intro h2 span {
+  display: block;
+  color: #b58a45;
+  font-style: italic;
+}
+
+.culture-detail-intro > p:last-child {
+  max-width: 750px;
+  margin: auto;
+  color: #777;
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* ========================================
+   DETAIL SECTIONS
+======================================== */
+
+.culture-detail-section {
+  padding: 100px 10%;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.culture-detail-section.reverse {
+  grid-template-columns: 1.1fr 0.9fr;
+  background: #f7f5ef;
+}
+
+.culture-detail-section.reverse .culture-detail-image {
+  order: 2;
+}
+
+.culture-detail-section.reverse .culture-detail-text {
+  order: 1;
+}
+
+/* ========================================
+   DETAIL IMAGES
+======================================== */
+
+.culture-detail-image {
+  height: 560px;
+  overflow: hidden;
+  background: #eeeae0;
+}
+
+.culture-detail-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.culture-detail-image:hover img {
+  transform: scale(1.04);
+}
+
+/* ========================================
+   DETAIL TEXT
+======================================== */
+
+.culture-detail-text h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 4vw, 50px);
+  color: #26362b;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 15px 0 25px;
+}
+
+.culture-detail-text h2 span {
+  display: block;
+  color: #b58a45;
+  font-style: italic;
+}
+
+.culture-detail-text > p:not(.culture-label) {
+  color: #747474;
+  font-size: 14px;
+  line-height: 2;
+  text-align: justify;
+  margin-bottom: 18px;
+}
+
+/* ========================================
+   CLOSING
+======================================== */
+
+.culture-closing {
+  min-height: 500px;
+  padding: 100px 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+
+  background:
+    linear-gradient(
+      rgba(22, 36, 27, 0.91),
+      rgba(22, 36, 27, 0.91)
+    ),
+    url("/images/prambanan-hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.culture-closing h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(40px, 5vw, 58px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 15px 0 25px;
+}
+
+.culture-closing h2 span {
+  display: block;
+  color: #d5b783;
+  font-style: italic;
+}
+
+.culture-closing > p:not(.culture-label) {
+  max-width: 650px;
+  color: #ddd;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 30px;
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.culture-button {
+  display: inline-block;
+  padding: 15px 28px;
+  background: #c5a46d;
+  color: #18271d;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.culture-button:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+/* ========================================
+   RESPONSIVE TABLET
+======================================== */
+
+@media (max-width: 900px) {
+  .culture-detail-section {
+    gap: 40px;
+  }
+
+  .culture-detail-image {
+    height: 450px;
+  }
+}
+
+/* ========================================
+   RESPONSIVE MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+  .culture-detail-intro {
+    padding: 135px 6% 75px;
+  }
+
+  .culture-detail-section,
+  .culture-detail-section.reverse {
+    padding: 75px 6%;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .culture-detail-section.reverse .culture-detail-image,
+  .culture-detail-section.reverse .culture-detail-text {
+    order: initial;
+  }
+
+  .culture-detail-image {
+    height: 350px;
+  }
+
+  .culture-detail-text h2 {
+    font-size: 38px;
+  }
+
+  .culture-detail-text > p:not(.culture-label) {
+    font-size: 13px;
+  }
+
+  .culture-closing {
+    padding: 80px 6%;
+  }
+}
+
+/* ========================================
+   RESPONSIVE SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+  .culture-detail-intro {
+    padding: 120px 6% 65px;
+  }
+
+  .culture-detail-image {
+    height: 280px;
+  }
+
+  .culture-detail-text h2 {
+    font-size: 34px;
+  }
+
+  .culture-detail-intro h2 {
+    font-size: 35px;
+  }
+
+  .culture-closing h2 {
+    font-size: 38px;
+  }
+
+  .culture-closing > p:not(.culture-label) {
+    font-size: 13px;
+  }
+}

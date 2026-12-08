@@ -1,0 +1,338 @@
+
+/* ========================================
+   GENERAL
+======================================== */
+
+.about-page {
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.about-section {
+  padding: 100px 10%;
+}
+
+/* ========================================
+   PAGE HEADING - TANPA HERO BESAR
+======================================== */
+
+.about-page-heading {
+  padding: 130px 10% 35px;
+  background: #f7f5ef;
+  text-align: center;
+  border-bottom: 1px solid #e9e4d8;
+}
+
+.about-page-heading-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.about-label,
+.about-section-label {
+  color: #b58a45;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.about-page-heading h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 55px);
+  font-weight: 500;
+  line-height: 1.2;
+  color: #26362b;
+  margin: 0 0 14px;
+}
+
+.about-page-heading h1 span {
+  display: block;
+  color: #b58a45;
+  font-style: italic;
+}
+
+.about-page-heading-content > p:last-child {
+  max-width: 650px;
+  margin: auto;
+  color: #747474;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ========================================
+   IMAGE
+======================================== */
+
+.about-image {
+  height: 540px;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.about-image:hover img {
+  transform: scale(1.04);
+}
+
+.image-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: white;
+  color: #26362b;
+  padding: 12px 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* ========================================
+   CONTENT
+======================================== */
+
+.about-content h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 4vw, 47px);
+  font-weight: 500;
+  line-height: 1.2;
+  color: #26362b;
+  margin: 0 0 28px;
+}
+
+.about-content h2 span {
+  display: block;
+  color: #b58a45;
+  font-style: italic;
+}
+
+.about-content > p:not(.about-section-label) {
+  color: #747474;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 19px;
+  text-align: justify;
+}
+
+/* ========================================
+   SECTION BACKGROUNDS
+======================================== */
+
+.about-intro {
+  background: #f7f5ef;
+}
+
+.about-history {
+  background: white;
+}
+
+.about-geography {
+  background: #f7f5ef;
+}
+
+/* ========================================
+   REVERSE LAYOUT
+======================================== */
+
+.reverse-layout {
+  grid-template-columns: 1.1fr 0.9fr;
+}
+
+.history-image {
+  height: 600px;
+}
+
+/* ========================================
+   PRAMBANAN TODAY
+======================================== */
+
+.about-today {
+  min-height: 650px;
+  background:
+    linear-gradient(
+      rgba(22, 36, 27, 0.9),
+      rgba(22, 36, 27, 0.9)
+    ),
+    url("/images/prambanan-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.about-today-overlay {
+  min-height: 650px;
+  padding: 110px 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-today-content {
+  max-width: 850px;
+  text-align: center;
+}
+
+.about-today h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(35px, 4vw, 52px);
+  font-weight: 500;
+  line-height: 1.25;
+  color: white;
+  margin: 0 0 30px;
+}
+
+.about-today h2 span {
+  display: block;
+  color: #d5b783;
+  font-style: italic;
+}
+
+.about-today-content > p:not(.about-section-label) {
+  color: #e2e2e2;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.about-button {
+  display: inline-block;
+  padding: 15px 28px;
+  background: #c5a46d;
+  color: #18271d;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.about-button:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.about-today-button {
+  margin-top: 25px;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+  .about-container {
+    gap: 40px;
+  }
+
+  .about-image {
+    height: 450px;
+  }
+
+  .history-image {
+    height: 520px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+  .about-page-heading {
+    padding: 110px 6% 30px;
+  }
+
+  .about-section {
+    padding: 75px 6%;
+  }
+
+  .about-container,
+  .reverse-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-image,
+  .history-image {
+    height: 350px;
+  }
+
+  .about-content h2 {
+    font-size: 36px;
+  }
+
+  .about-content > p:not(.about-section-label) {
+    font-size: 13px;
+  }
+
+  .about-today-overlay {
+    padding: 80px 6%;
+    min-height: auto;
+  }
+
+  .about-today h2 {
+    font-size: 36px;
+  }
+
+  .about-today-content > p:not(.about-section-label) {
+    font-size: 13px;
+  }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+  .about-page-heading {
+    padding: 95px 6% 25px;
+  }
+
+  .about-page-heading h1 {
+    font-size: 34px;
+  }
+
+  .about-page-heading-content > p:last-child {
+    font-size: 13px;
+  }
+
+  .about-image,
+  .history-image {
+    height: 290px;
+  }
+
+  .about-content h2 {
+    font-size: 32px;
+  }
+
+  .about-today h2 {
+    font-size: 32px;
+  }
+
+  .image-caption {
+    font-size: 9px;
+    padding: 10px 13px;
+  }
+}

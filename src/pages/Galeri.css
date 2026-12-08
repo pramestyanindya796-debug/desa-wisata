@@ -1,0 +1,281 @@
+
+/* ========================================
+   GENERAL
+======================================== */
+
+.galeri-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f8f7f2;
+}
+
+/* ========================================
+   PAGE HEADING
+======================================== */
+
+.galeri-page-heading {
+  padding: 130px 10% 35px;
+  background: #f7f5ef;
+  text-align: center;
+  border-bottom: 1px solid #e9e4d8;
+}
+
+.galeri-page-heading-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.galeri-label {
+  display: block;
+  color: #b58a45;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.galeri-page-heading h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(40px, 5vw, 58px);
+  font-weight: 500;
+  color: #26352b;
+  line-height: 1.2;
+  margin: 0 0 14px;
+}
+
+.galeri-page-heading h1 span {
+  display: block;
+  color: #b58a45;
+  font-style: italic;
+}
+
+.galeri-page-heading-content > p:last-child {
+  max-width: 650px;
+  margin: auto;
+  color: #6c756d;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ========================================
+   GALERI SECTION
+======================================== */
+
+.galeri-section {
+  padding: 75px 8% 90px;
+  background: #f8f7f2;
+}
+
+.galeri-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ========================================
+   GRID GALERI
+======================================== */
+
+.galeri-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.galeri-card {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #e8e5dc;
+}
+
+.galeri-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.galeri-card:hover img {
+  transform: scale(1.08);
+}
+
+.galeri-card:focus-visible {
+  outline: 3px solid #b58a45;
+  outline-offset: 3px;
+}
+
+/* ========================================
+   OVERLAY FOTO
+======================================== */
+
+.galeri-overlay {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 25px 20px;
+  color: white;
+  background: linear-gradient(
+    transparent,
+    rgba(0, 0, 0, 0.8)
+  );
+}
+
+.galeri-overlay h3 {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 0 10px;
+  line-height: 1.4;
+}
+
+.galeri-overlay span {
+  display: inline-block;
+  font-size: 12px;
+  color: white;
+  opacity: 0;
+  line-height: 1.7;
+  transition: 0.3s ease;
+}
+
+.galeri-card:hover .galeri-overlay span,
+.galeri-card:focus-visible .galeri-overlay span {
+  opacity: 1;
+}
+
+/* ========================================
+   LIGHTBOX
+======================================== */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.92);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+}
+
+.lightbox-content {
+  max-width: 1000px;
+  max-height: 90vh;
+  text-align: center;
+}
+
+.lightbox-content img {
+  max-width: 100%;
+  max-height: 78vh;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+.lightbox-content h3 {
+  font-family: Georgia, serif;
+  color: white;
+  margin-top: 18px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 45px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.lightbox-close:hover {
+  color: #d6ad68;
+}
+
+/* ========================================
+   RESPONSIVE TABLET
+======================================== */
+
+@media (max-width: 900px) {
+  .galeri-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .galeri-card {
+    height: 270px;
+  }
+}
+
+/* ========================================
+   RESPONSIVE MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+  .galeri-page-heading {
+    padding: 110px 6% 30px;
+  }
+
+  .galeri-section {
+    padding: 65px 6% 75px;
+  }
+
+  .galeri-grid {
+    gap: 18px;
+  }
+
+  .galeri-card {
+    height: 240px;
+  }
+}
+
+/* ========================================
+   RESPONSIVE SMALL MOBILE
+======================================== */
+
+@media (max-width: 500px) {
+  .galeri-page-heading {
+    padding: 95px 6% 25px;
+  }
+
+  .galeri-page-heading h1 {
+    font-size: 38px;
+  }
+
+  .galeri-page-heading-content > p:last-child {
+    font-size: 13px;
+  }
+
+  .galeri-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .galeri-card {
+    height: 270px;
+  }
+
+  .galeri-overlay span {
+    opacity: 1;
+  }
+
+  .lightbox {
+    padding: 15px;
+  }
+
+  .lightbox-close {
+    top: 10px;
+    right: 20px;
+    font-size: 40px;
+  }
+
+  .lightbox-content h3 {
+    font-size: 17px;
+  }
+}

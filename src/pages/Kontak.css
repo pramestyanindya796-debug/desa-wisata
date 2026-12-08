@@ -1,0 +1,309 @@
+
+/* ========================================
+   GENERAL
+======================================== */
+
+.kontak-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f8f7f2;
+}
+
+/* ========================================
+   SECTION KONTAK
+======================================== */
+
+.kontak-section {
+  padding: 130px 8% 90px;
+  background: #f8f7f2;
+}
+
+.kontak-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ========================================
+   HEADING KONTAK
+======================================== */
+
+.kontak-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.kontak-section-label {
+  display: block;
+  color: #b58a45;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.kontak-heading h2 {
+  font-family: Georgia, serif;
+  color: #26352b;
+  font-size: clamp(34px, 4vw, 45px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 20px;
+}
+
+.kontak-heading h2 span {
+  display: block;
+  color: #b58a45;
+  font-style: italic;
+}
+
+.kontak-heading p {
+  color: #6c756d;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: auto;
+}
+
+/* ========================================
+   KONTEN KONTAK
+======================================== */
+
+.kontak-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+/* ========================================
+   INFORMASI KONTAK
+======================================== */
+
+.kontak-info {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.kontak-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.kontak-icon {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  background: #f2eadb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+/* ========================================
+   LINK KONTAK
+======================================== */
+
+.kontak-item-link {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s ease;
+}
+
+.kontak-item-link:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.kontak-item h3 {
+  font-family: Georgia, serif;
+  color: #26352b;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 0 7px;
+}
+
+.kontak-item p {
+  color: #777;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.kontak-item-link span {
+  display: inline-block;
+  margin-top: 8px;
+  color: #b58a45;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ========================================
+   HIGHLIGHT KONTAK
+======================================== */
+
+.kontak-highlight {
+  background:
+    linear-gradient(
+      rgba(22, 36, 27, 0.93),
+      rgba(22, 36, 27, 0.93)
+    ),
+    url("/images/prambanan-hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  color: white;
+  padding: 50px;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100%;
+}
+
+.kontak-highlight > span {
+  color: #d6ad68;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+.kontak-highlight h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 3vw, 40px);
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 22px 0;
+}
+
+.kontak-highlight h2 span {
+  display: block;
+  color: #d5b783;
+  font-style: italic;
+}
+
+.kontak-highlight p {
+  color: #ddd;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.kontak-button {
+  display: inline-block;
+  width: fit-content;
+  margin-top: 30px;
+  padding: 15px 28px;
+
+  background: #c5a46d;
+  color: #18271d;
+
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.kontak-button:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+/* ========================================
+   RESPONSIVE TABLET
+======================================== */
+
+@media (max-width: 900px) {
+  .kontak-content {
+    grid-template-columns: 1fr;
+  }
+
+  .kontak-highlight {
+    min-height: 380px;
+  }
+}
+
+/* ========================================
+   RESPONSIVE MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+  .kontak-section {
+    padding: 110px 6% 75px;
+  }
+
+  .kontak-heading {
+    margin-bottom: 40px;
+  }
+
+  .kontak-heading h2 {
+    font-size: 36px;
+  }
+
+  .kontak-highlight {
+    padding: 35px;
+  }
+}
+
+/* ========================================
+   RESPONSIVE SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+  .kontak-section {
+    padding: 95px 6% 65px;
+  }
+
+  .kontak-heading h2 {
+    font-size: 31px;
+  }
+
+  .kontak-heading p {
+    font-size: 13px;
+  }
+
+  .kontak-item {
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .kontak-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    font-size: 19px;
+  }
+
+  .kontak-item h3 {
+    font-size: 16px;
+  }
+
+  .kontak-item p {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .kontak-highlight {
+    padding: 28px;
+    min-height: 350px;
+  }
+
+  .kontak-highlight h2 {
+    font-size: 29px;
+  }
+}

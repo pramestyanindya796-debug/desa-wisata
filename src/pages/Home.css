@@ -1,0 +1,797 @@
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 140px 10% 120px 6%;
+  color: white;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(15, 25, 20, 0.88) 0%,
+      rgba(15, 25, 20, 0.68) 45%,
+      rgba(15, 25, 20, 0.2) 100%
+    ),
+    url("/images/prambanan-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+}
+
+.hero-label {
+  color: #d5b783;
+  letter-spacing: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 5.5vw, 76px);
+  line-height: 1.15;
+  font-weight: 500;
+  margin: 0;
+}
+
+.hero h1 span {
+  display: inline-block;
+  color: #d5b783;
+  font-style: italic;
+}
+
+.hero-description {
+  max-width: 520px;
+  line-height: 1.9;
+  margin: 28px 0 32px;
+  color: #eeeeee;
+  font-size: 15px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 28px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #c5a46d;
+  color: #18271d;
+}
+
+.btn-primary:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 1px solid white;
+  color: white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: #18271d;
+  transform: translateY(-3px);
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 30px;
+  left: 6%;
+  right: 10%;
+  z-index: 2;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #dddddd;
+}
+
+
+/* =========================
+   GENERAL SECTION
+========================= */
+
+.section-label {
+  color: #b58a45;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 55px;
+}
+
+.section-heading h2,
+.discover-content h2,
+.visit-content h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.2;
+  font-weight: 500;
+  color: #26362b;
+  margin: 0 0 20px;
+}
+
+.section-heading h2 span,
+.discover-content h2 span,
+.visit-content h2 span {
+  color: #b58a45;
+  font-style: italic;
+}
+
+.section-heading > p:last-child {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.section-button {
+  display: inline-block;
+  padding: 14px 27px;
+  background: #26362b;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.section-button:hover {
+  background: #b58a45;
+  transform: translateY(-3px);
+}
+
+
+/* =========================
+   DISCOVER SECTION
+========================= */
+
+.discover-section {
+  padding: 110px 10%;
+  background: #f7f5ef;
+}
+
+.discover-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.discover-image {
+  position: relative;
+  height: 480px;
+}
+
+.discover-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.discover-image-label {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  background: white;
+  padding: 20px 25px;
+}
+
+.discover-image-label span {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #b58a45;
+}
+
+.discover-image-label h3 {
+  color: #26362b;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin: 8px 0 0;
+}
+
+.discover-content h2 {
+  margin-bottom: 25px;
+}
+
+.discover-content > p:not(.section-label) {
+  color: #777;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 18px;
+}
+
+.discover-content .section-button {
+  margin-top: 15px;
+}
+
+
+/* =========================
+   EXPLORE OUR CULTURE
+========================= */
+
+.culture-section {
+  padding: 110px 10%;
+  background: linear-gradient(
+    135deg,
+    #e5ece3 0%,
+    #f7f5ef 48%,
+    #e9e0d0 100%
+  );
+}
+
+.culture-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.culture-section .section-heading {
+  max-width: 700px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.culture-section .section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 500;
+  color: #26362b;
+  line-height: 1.2;
+  margin: 0 0 20px;
+}
+
+.culture-section .section-heading h2 span {
+  display: block;
+  color: #a77d3d;
+  font-style: italic;
+}
+
+.culture-section .section-heading > p:last-child {
+  color: #667168;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.culture-card {
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: #fffefa;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  transition: 0.3s ease;
+  font-family: inherit;
+  box-shadow: 0 8px 25px rgba(38, 54, 43, 0.07);
+}
+
+.culture-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(38, 54, 43, 0.15);
+}
+
+.culture-card-image {
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+}
+
+.culture-card-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.culture-card:hover .culture-card-image img {
+  transform: scale(1.06);
+}
+
+.culture-card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 22px;
+  color: white;
+  font-size: 12px;
+  letter-spacing: 1px;
+  background: linear-gradient(transparent, rgba(0,0,0,.7));
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.culture-card:hover .culture-card-overlay {
+  opacity: 1;
+}
+
+.culture-card-content {
+  padding: 25px 28px 30px;
+}
+
+.culture-card-content > span {
+  color: #a77d3d;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.culture-card-content h3 {
+  font-family: Georgia, serif;
+  color: #26362b;
+  font-size: 25px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.culture-card-content p {
+  color: #707970;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* TOMBOL JELAJAHI SEMUA BUDAYA */
+
+.culture-button {
+  text-align: center;
+  margin-top: 45px;
+}
+
+.culture-button .section-button {
+  display: inline-block;
+  background: #c5a46d;
+  color: #18271d;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 0;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.culture-button .section-button:hover {
+  background: white;
+  color: #18271d;
+  transform: translateY(-3px);
+}
+
+
+/* =========================
+   CULTURE MODAL
+========================= */
+
+.culture-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  padding: 20px;
+  background: rgba(10, 18, 13, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.culture-modal {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #f7f5ef;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  animation: cultureModalShow 0.3s ease;
+}
+
+@keyframes cultureModalShow {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.culture-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #26362b;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.culture-modal-image {
+  min-height: 400px;
+}
+
+.culture-modal-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.culture-modal-content {
+  padding: 50px 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.culture-modal-content > span {
+  color: #b58a45;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.culture-modal-content h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 500;
+  color: #26362b;
+  margin: 18px 0;
+}
+
+.culture-modal-content p {
+  color: #747474;
+  font-size: 13px;
+  line-height: 2;
+  text-align: justify;
+  margin-bottom: 25px;
+}
+
+.culture-modal-button {
+  display: inline-block;
+  width: fit-content;
+  padding: 14px 22px;
+  background: #26362b;
+  color: white;
+  font-size: 12px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.culture-modal-button:hover {
+  background: #b58a45;
+  color: white;
+}
+
+
+/* =========================
+   GALLERY PREVIEW
+========================= */
+
+.gallery-preview-section {
+  padding: 110px 10%;
+  background: #f7f5ef;
+}
+
+.gallery-preview-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.gallery-preview-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  grid-template-rows: 220px 220px;
+  gap: 18px;
+}
+
+.gallery-preview-item {
+  overflow: hidden;
+}
+
+.gallery-preview-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: 0.5s ease;
+}
+
+.gallery-preview-item:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-large {
+  grid-row: span 2;
+}
+
+.gallery-preview-button {
+  text-align: center;
+  margin-top: 45px;
+}
+
+
+/* =========================
+   VISIT SECTION
+========================= */
+
+.visit-section {
+  position: relative;
+  min-height: 440px;
+  padding: 90px 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background:
+    linear-gradient(
+      rgba(22, 35, 27, 0.86),
+      rgba(22, 35, 27, 0.86)
+    ),
+    url("/images/prambanan-hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.visit-content {
+  max-width: 700px;
+}
+
+.visit-content h2 {
+  color: white;
+}
+
+.visit-content h2 span {
+  color: #d5b783;
+}
+
+.visit-content > p:not(.section-label) {
+  color: #e0e0e0;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 20px auto 30px;
+  max-width: 570px;
+}
+
+.visit-button {
+  display: inline-block;
+  background: #c5a46d;
+  color: #18271d;
+  padding: 15px 30px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.visit-button:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .discover-container {
+    gap: 40px;
+  }
+
+  .discover-image {
+    height: 400px;
+  }
+
+  .culture-grid {
+    gap: 15px;
+  }
+
+  .culture-card {
+    padding: 0;
+  }
+}
+
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 90vh;
+    padding: 120px 6% 110px;
+    background-position: 60% center;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .discover-section,
+  .culture-section,
+  .gallery-preview-section {
+    padding: 75px 6%;
+  }
+
+  .discover-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .discover-image {
+    height: 380px;
+  }
+
+  .culture-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .culture-card {
+    min-height: auto;
+  }
+
+  .culture-card-image {
+    height: 250px;
+  }
+
+  .culture-modal {
+    grid-template-columns: 1fr;
+  }
+
+  .culture-modal-image {
+    min-height: 220px;
+    height: 220px;
+  }
+
+  .culture-modal-content {
+    padding: 30px 25px;
+  }
+
+  .culture-modal-content h2 {
+    font-size: 29px;
+  }
+
+  .gallery-preview-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 250px 180px;
+  }
+
+  .gallery-large {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .visit-section {
+    padding: 75px 6%;
+    min-height: 400px;
+  }
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 85vh;
+    padding: 110px 6% 100px;
+    background-position: 58% center;
+  }
+
+  .hero-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+    line-height: 1.2;
+  }
+
+  .hero-description {
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 22px 0 26px;
+  }
+
+  .hero-buttons {
+    gap: 12px;
+  }
+
+  .btn-primary,
+  .btn-outline {
+    padding: 13px 20px;
+    font-size: 12px;
+  }
+
+  .hero-bottom {
+    bottom: 22px;
+    font-size: 9px;
+  }
+
+  .section-heading h2,
+  .discover-content h2,
+  .visit-content h2 {
+    font-size: 32px;
+  }
+
+  .discover-image {
+    height: 300px;
+  }
+
+  .discover-image-label {
+    left: 15px;
+    bottom: 15px;
+    padding: 15px 18px;
+  }
+
+  .discover-image-label h3 {
+    font-size: 19px;
+  }
+
+  .gallery-preview-grid {
+    grid-template-rows: 200px 140px;
+    gap: 10px;
+  }
+
+  .culture-card {
+    padding: 0;
+  }
+
+  .culture-card-content {
+    padding: 22px;
+  }
+}
+
