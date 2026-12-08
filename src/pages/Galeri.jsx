@@ -6,12 +6,12 @@ function Galeri() {
   const [selectedPhoto, setSelectedPhoto] = useState(null);
 
   const photos = [
-    { image: "/images/prambanan1.jpg", title: "Keindahan Candi Prambanan" },
-    { image: "/images/prambanan2.jpg", title: "Kompleks Candi Prambanan" },
-    { image: "/images/prambanan3.jpg", title: "Arsitektur Candi Prambanan" },
-    { image: "/images/prambanan4.jpg", title: "Candi dari Sudut Berbeda" },
-    { image: "/images/prambanan5.jpg", title: "Pesona Candi Prambanan" },
-    { image: "/images/prambanan6.jpg", title: "Warisan Budaya Indonesia" },
+    { image: import.meta.env.BASE_URL + "images/prambanan1.jpg", title: "Keindahan Candi Prambanan" },
+    { image: import.meta.env.BASE_URL + "images/prambanan2.jpg", title: "Kompleks Candi Prambanan" },
+    { image: import.meta.env.BASE_URL + "images/prambanan3.jpg", title: "Arsitektur Candi Prambanan" },
+    { image: import.meta.env.BASE_URL + "images/prambanan4.jpg", title: "Candi dari Sudut Berbeda" },
+    { image: import.meta.env.BASE_URL + "images/prambanan5.jpg", title: "Pesona Candi Prambanan" },
+    { image: import.meta.env.BASE_URL + "images/prambanan6.jpg", title: "Warisan Budaya Indonesia" },
   ];
 
   return (

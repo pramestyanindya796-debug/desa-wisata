@@ -1,0 +1,64 @@
+name: Deploy ke GitHub Pages
+
+on:
+  # jalan otomatis setiap kali ada push ke branch main
+  push:
+    branches: [main]
+  # bisa juga dijalankan manual lewat tab Actions
+  workflow_dispatch:
+
+# izin yang dibutuhkan untuk menerbitkan ke GitHub Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# kalau ada dua push beruntun, yang lama dibatalkan
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil kode dari repo
+        uses: actions/checkout@v4
+
+      - name: Siapkan Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Pasang dependency
+        run: npm ci
+
+      - name: Build project
+        run: npm run build
+
+      # React Router butuh ini: tanpa 404.html, halaman seperti
+      # /desa-wisata/galeri akan error kalau dibuka langsung atau di-refresh
+      - name: Siapkan fallback untuk React Router
+        run: cp dist/index.html dist/404.html
+
+      - name: Konfigurasi GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Unggah hasil build
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Terbitkan ke GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

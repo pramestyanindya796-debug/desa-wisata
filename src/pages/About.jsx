@@ -28,7 +28,7 @@ function About() {
 
           <div className="about-image">
             <img
-              src="/images/prambanan-discover.jpg"
+              src={import.meta.env.BASE_URL + "images/prambanan-discover.jpg"}
               alt="Panorama kawasan Candi Prambanan"
             />
             <span className="image-caption">
@@ -164,7 +164,7 @@ function About() {
 
           <div className="about-image history-image">
             <img
-              src="/images/prambanan2.jpg"
+              src={import.meta.env.BASE_URL + "images/prambanan2.jpg"}
               alt="Arsitektur dan relief Candi Prambanan"
             />
             <span className="image-caption">
@@ -181,7 +181,7 @@ function About() {
 
           <div className="about-image">
             <img
-              src="/images/prambanan3.jpg"
+              src={import.meta.env.BASE_URL + "images/prambanan3.jpg"}
               alt="Pemandangan kawasan Prambanan"
             />
             <span className="image-caption">

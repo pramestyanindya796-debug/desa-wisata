@@ -344,6 +344,30 @@
   opacity: 1;
 }
 
+/* nomor urut di pojok kiri atas gambar kartu */
+.culture-number {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 46px;
+  height: 36px;
+  padding: 0 12px;
+
+  background: rgba(24, 39, 29, 0.85);
+  color: #c5a46d;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+
 .culture-card-content {
   padding: 25px 28px 30px;
 }

@@ -8,30 +8,34 @@ function Home() {
 
   const cultureItems = [
     {
+      number: "01",
       category: "HISTORY & HERITAGE",
       title: "Warisan Sejarah",
-      image: "/images/prambanan2.jpg",
+      image: import.meta.env.BASE_URL + "images/prambanan2.jpg",
       description:
         "Prambanan menyimpan peninggalan sejarah yang menjadi bukti perkembangan peradaban masa lampau. Salah satu yang paling dikenal adalah kompleks Candi Prambanan dengan arsitektur megah dan relief yang memiliki nilai sejarah serta budaya.",
     },
     {
+      number: "02",
       category: "ART & PERFORMANCE",
       title: "Seni Pertunjukan",
-      image: "/images/budaya-tari.jpg",
+      image: import.meta.env.BASE_URL + "images/budaya-tari.jpg",
       description:
         "Seni pertunjukan menjadi salah satu cara untuk mengenalkan dan menjaga warisan budaya. Salah satu pertunjukan yang terkenal di kawasan Prambanan adalah Sendratari Ramayana, yang memadukan seni tari, musik, dan kisah Ramayana.",
     },
     {
+      number: "03",
       category: "LOCAL TRADITIONS",
       title: "Tradisi Masyarakat",
-      image: "/images/budaya-tradisi.jpg",
+      image: import.meta.env.BASE_URL + "images/budaya-tradisi.jpg",
       description:
         "Kehidupan masyarakat di kawasan Prambanan memiliki hubungan erat dengan nilai-nilai budaya Jawa. Kebiasaan, kegiatan sosial, dan tradisi lokal menjadi bagian dari identitas masyarakat yang menarik untuk dikenal.",
     },
     {
+      number: "04",
       category: "LOCAL CREATIVITY",
       title: "Kreativitas Lokal",
-      image: "/images/budaya-kerajinan.jpg",
+      image: import.meta.env.BASE_URL + "images/budaya-kerajinan.jpg",
       description:
         "Kreativitas lokal terlihat melalui kerajinan, produk, dan karya yang dikembangkan masyarakat. Potensi tersebut dapat menjadi bagian dari pengalaman wisata sekaligus mendukung perkembangan ekonomi lokal.",
     },
@@ -80,7 +84,7 @@ function Home() {
 
           <div className="discover-image">
             <img
-              src="/images/prambanan-discover.jpg"
+              src={import.meta.env.BASE_URL + "images/prambanan-discover.jpg"}
               alt="Kompleks Candi Prambanan"
             />
 
@@ -252,21 +256,21 @@ function Home() {
 
             <div className="gallery-preview-item gallery-large">
               <img
-                src="/images/prambanan1.jpg"
+                src={import.meta.env.BASE_URL + "images/prambanan1.jpg"}
                 alt="Keindahan Candi Prambanan"
               />
             </div>
 
             <div className="gallery-preview-item">
               <img
-                src="/images/prambanan2.jpg"
+                src={import.meta.env.BASE_URL + "images/prambanan2.jpg"}
                 alt="Kompleks Candi Prambanan"
               />
             </div>
 
             <div className="gallery-preview-item">
               <img
-                src="/images/prambanan3.jpg"
+                src={import.meta.env.BASE_URL + "images/prambanan3.jpg"}
                 alt="Arsitektur Candi Prambanan"
               />
             </div>

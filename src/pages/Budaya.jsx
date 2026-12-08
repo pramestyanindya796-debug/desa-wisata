@@ -27,7 +27,7 @@ function Budaya() {
       <section className="culture-detail-section">
         <div className="culture-detail-image">
           <img
-            src="/images/prambanan2.jpg"
+            src={import.meta.env.BASE_URL + "images/prambanan2.jpg"}
             alt="Candi Prambanan"
           />
         </div>
@@ -74,7 +74,7 @@ function Budaya() {
       <section className="culture-detail-section reverse">
         <div className="culture-detail-image">
           <img
-            src="/images/budaya-tari.jpg"
+            src={import.meta.env.BASE_URL + "images/budaya-tari.jpg"}
             alt="Pertunjukan seni tari Ramayana"
           />
         </div>
@@ -119,7 +119,7 @@ function Budaya() {
       <section className="culture-detail-section">
         <div className="culture-detail-image">
           <img
-            src="/images/budaya-tradisi.jpg"
+            src={import.meta.env.BASE_URL + "images/budaya-tradisi.jpg"}
             alt="Suasana kawasan Prambanan"
           />
         </div>
@@ -166,7 +166,7 @@ function Budaya() {
       <section className="culture-detail-section reverse">
         <div className="culture-detail-image">
           <img
-            src="/images/budaya-kerajinan.jpg"
+            src={import.meta.env.BASE_URL + "images/budaya-kerajinan.jpg"}
             alt="Kerajinan dan kreativitas lokal"
           />
         </div>
